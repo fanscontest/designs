@@ -10,6 +10,7 @@ When a mockup uses an existing pattern or asset, link to its canonical folder in
 | --- | --- | --- |
 | Mobile app | Home, Spaces, contest detail and Play | [Core screens](mobile/core-screens/) |
 | Mobile app | Space detail, Creative entry, Juror scoring and Buddy Board detail | [Community and creative](mobile/community-and-creative/) |
+| Web app | Home, Spaces, Play, navigation and supporting references | [Web app mockups](web/) |
 | Marketing website | Four-friends landing page, desktop and phone | [Four friends](website/four-friends/) |
 
 Open a board’s README on GitHub for its screenshots. Clone or download the repository and open its `index.html` in a browser to use the interactive version.
