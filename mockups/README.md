@@ -10,6 +10,7 @@ When a mockup uses an existing pattern or asset, link to its canonical folder in
 | --- | --- | --- |
 | Mobile app | Home, Spaces, contest detail and Play | [Core screens](mobile/core-screens/) |
 | Mobile app | Space detail, Creative entry, Juror scoring and Buddy Board detail | [Community and creative](mobile/community-and-creative/) |
+| Mobile app | Activity, Prediction slip, Code Swap and Personal result | [Playing and results](mobile/playing-and-results/) |
 | Web app | Home, Spaces, Play, navigation and supporting references | [Web app mockups](web/) |
 | Marketing website | Four-friends landing page, desktop and phone | [Four friends](website/four-friends/) |
 
