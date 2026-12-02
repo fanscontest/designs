@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Fans Contest · Find your people and play together</title>
+    <link rel="stylesheet" href="landing.css" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top"
+          ><img
+            alt=""
+            src="assets/fans-contest-192.png"
+          />Fans Contest</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="#play">Explore contests</a
+          ><a href="#brand-space">Brands &amp; creators</a
+          ><a href="#boards">Community</a>
+        </nav>
+        <a class="button plum top-cta" href="#download">Get the app ↗</a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="four-hero wrap" aria-labelledby="headline">
+        <div class="four-intro">
+          <h1 id="headline">Play together. <em>Anywhere.</em></h1>
+          <a class="button yellow" href="#play">Try a contest ↓</a>
+        </div>
+        <div
+          class="four-scenes"
+          role="img"
+          aria-label="Four friends in different homes share a matchday moment. One smiles over dinner, another grips his phone, and two celebrate."
+        >
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="four-result">
+          <span>Friends’ Buddy Board <small>Sample</small></span
+          ><strong>Ada moves up to 2nd ↑</strong>
+        </div>
+      </section>
+      <section class="catalog" id="play">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">The contest floor</p>
+            <h2>Find something you love.</h2>
+            <p>
+              Score a photo, solve a word puzzle, or call the weekend’s matches.
+              Try a sample on your own or compare answers with a friend.
+            </p>
+          </div>
+          <div class="games" id="games"></div>
+        </div>
+      </section>
+      <section class="wrap host-section" id="hosts">
+        <div class="section-head">
+          <p class="kicker">Host a Space</p>
+          <h2>Bring your people together.</h2>
+          <p>
+            A Space can start with your group chat. It can also be the place
+            where a brand rewards its fans or a creator meets their listeners.
+          </p>
+        </div>
+        <div class="campaign">
+          <div class="campaign-image">
+            <img
+              id="campaign-photo"
+              src="assets/shortlist.jpg"
+              alt="Three views of Lagos from the Friday Movie Club photo challenge"
+            /><span id="campaign-caption"
+              >Friday Movie Club · Sample Space</span
+            >
+          </div>
+          <div class="campaign-copy">
+            <div
+              class="switch"
+              role="group"
+              aria-label="Choose a hosting example"
+            >
+              <button data-campaign="friends" aria-pressed="true">
+                With friends
+              </button>
+              <button
+                id="brand-space"
+                data-campaign="brand"
+                aria-pressed="false"
+              >
+                For a brand</button
+              ><button data-campaign="creator" aria-pressed="false">
+                For a creator
+              </button>
+            </div>
+            <div id="campaign-content" aria-live="polite"></div>
+            <a class="textlink" href="#download">Start a Space in the app ↗</a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap mechanics" id="zones">
+        <div class="timing">
+          <p class="kicker">Inside a Quiz</p>
+          <h2>Timing can change the score.</h2>
+          <p>
+            A host’s submission-zone configuration can apply different
+            deductions to early and later entries. Move the slider to see how a
+            100-point answer scores in this sample quiz.
+          </p>
+          <div class="zone-key">
+            <span>First 25% <b>Full points</b></span
+            ><span>Next 50% <b>10% deduction</b></span
+            ><span>Last 25% <b>20% deduction</b></span>
+          </div>
+          <label for="position"
+            >Your submission order
+            <output id="order" for="position">10 of 100</output></label
+          ><input id="position" type="range" min="1" max="100" value="10" />
+          <div class="scoreline">
+            Your sample score <strong id="points">100 pts</strong>
+          </div>
+        </div>
+        <div class="tourney" id="tournaments">
+          <p class="kicker">Tournaments</p>
+          <h2>Give next week a storyline.</h2>
+          <p>
+            Link contests into rounds so fans have another date to come back
+            for.
+          </p>
+          <ol>
+            <li><small>Round 1</small><b>Name that film quote</b></li>
+            <li><small>Round 2</small><b>Predict awards night</b></li>
+            <li><small>Final</small><b>Recognise the scene</b></li>
+          </ol>
+          <small>Sample Friday Movie Club tournament</small>
+        </div>
+      </section>
+      <section class="boards" id="boards">
+        <div class="wrap board-grid">
+          <div>
+            <p class="kicker">Community standings</p>
+            <h2>Who’s leading?<br />Depends who’s asking.</h2>
+            <p>
+              Follow a contest as scores come in. Compare places with your
+              friends, or see who keeps showing up for your Space.
+            </p>
+            <div class="board-switch" aria-label="Choose standings">
+              <button data-board="live" aria-pressed="true">Live ranking</button
+              ><button data-board="buddy" aria-pressed="false">
+                Buddy Board</button
+              ><button data-board="space" aria-pressed="false">
+                Space leaderboard
+              </button>
+            </div>
+          </div>
+          <div class="standings" id="standings" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="full-footer" id="download">
+      <div class="wrap">
+        <div class="foot-main">
+          <div>
+            <h2>Join the family<span>.</span></h2>
+            <p>
+              Find a Space that loves what you love, or start one with your
+              friends.
+            </p>
+          </div>
+          <div class="stores">
+            <a
+              class="button yellow"
+              href="https://apps.apple.com/us/app/fans-contest/id1660521129"
+              >App Store ↗</a
+            ><a
+              class="button outline"
+              href="https://play.google.com/store/apps/details?id=com.fanscontest"
+              >Google Play ↗</a
+            >
+          </div>
+        </div>
+        <div class="footer-links">
+          <a class="brand" href="#top"
+            ><img
+              alt=""
+              src="assets/fans-contest-192.png"
+            />Fans Contest</a
+          >
+          <nav aria-label="Discover">
+            <h3>Discover</h3>
+            <a href="#hosts">Spaces</a><a href="#play">Browse contests</a
+            ><a href="#boards">Community standings</a>
+          </nav>
+          <nav aria-label="For hosts">
+            <h3>For hosts</h3>
+            <a href="#hosts">Hosting with friends</a
+            ><a href="#brand-space">Brand &amp; creator Spaces</a
+            ><a href="#zones">Submission zones</a
+            ><a href="#tournaments">Tournaments</a>
+          </nav>
+          <nav aria-label="Help">
+            <h3>Help</h3>
+            <a href="https://fanscontest.com/help"
+              >Help centre</a
+            ><a
+              href="https://fanscontest.com/help#fan-guide"
+              >Fan guide</a
+            ><a
+              href="https://fanscontest.com/help#contest-rules"
+              >Contest rules</a
+            ><a href="mailto:contact@fanscontest.com">Contact support</a>
+          </nav>
+        </div>
+        <nav class="legal" aria-label="Legal and downloads">
+          <details>
+            <summary>Get the app</summary>
+            <a href="https://apps.apple.com/us/app/fans-contest/id1660521129"
+              >App Store</a
+            ><a
+              href="https://play.google.com/store/apps/details?id=com.fanscontest"
+              >Google Play</a
+            >
+          </details>
+          <a
+            href="https://fanscontest.com/privacy"
+            >Privacy</a
+          ><a
+            href="https://fanscontest.com/terms"
+            >Terms</a
+          ><a href="#top">Back to top ↑</a>
+        </nav>
+      </div>
+    </footer>
+    <dialog aria-labelledby="demo-title">
+      <button class="close" aria-label="Close preview">×</button>
+      <div id="demo"></div>
+    </dialog>
+    <script src="landing.js"></script>
+  </body>
+</html>
